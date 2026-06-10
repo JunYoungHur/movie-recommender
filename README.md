@@ -28,8 +28,6 @@ docs/
 
 ## Contributors
 
-데이터마이닝 수업 3인 팀 프로젝트입니다.
-
 - 허준영 (Junyoung Hur)
 - 이희수 (Huisu Lee)
 - 김성민 (Seongmin Kim)
